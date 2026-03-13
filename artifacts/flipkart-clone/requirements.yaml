@@ -1,0 +1,27 @@
+packages:
+  "framer-motion": "For page transitions, carousel animations, and UI micro-interactions"
+  "embla-carousel-react": "For touch-friendly product image carousels and banners"
+  "embla-carousel-autoplay": "For auto-playing hero banners"
+  "react-hook-form": "For form state management in auth and checkout"
+  "@hookform/resolvers": "For Zod validation with react-hook-form"
+  "zod": "For strict schema validation on forms"
+
+images:
+  - path: "artifacts/flipkart-clone/public/images/hero-electronics.png"
+    description: "Vibrant e-commerce hero banner advertising an electronics and smartphone sale, bold blue and yellow colors with 3D tech elements"
+    aspect_ratio: "16:9"
+  - path: "artifacts/flipkart-clone/public/images/hero-fashion.png"
+    description: "Stylish e-commerce hero banner for a fashion sale, bright orange and red colors with modern typography"
+    aspect_ratio: "16:9"
+  - path: "artifacts/flipkart-clone/public/images/deal-bg.png"
+    description: "Abstract modern background mesh gradient in deep blue to purple with subtle light leaks for deal of the day section"
+    aspect_ratio: "16:9"
+  - path: "artifacts/flipkart-clone/public/images/empty-cart.png"
+    description: "Minimalist 3D illustration of an empty shopping cart on a clean background"
+    aspect_ratio: "1:1"
+
+notes:
+  - Using wouter for routing.
+  - Using @workspace/api-client-react for TanStack Query hooks.
+  - Assuming the backend will handle Auth via cookie sessions (/api/auth/me).
+  - Seeded static data as a fallback to ensure products are visible immediately.
