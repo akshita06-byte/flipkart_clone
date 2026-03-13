@@ -11,7 +11,7 @@ export function Footer() {
             <li><Link href="/">Contact Us</Link></li>
             <li><Link href="/">About Us</Link></li>
             <li><Link href="/">Careers</Link></li>
-            <li><Link href="/">FlipStore Stories</Link></li>
+            <li><Link href="/">Flipkart Stories</Link></li>
             <li><Link href="/">Press</Link></li>
           </ul>
         </div>
@@ -48,7 +48,7 @@ export function Footer() {
         <div className="col-span-2 lg:border-l border-[#454d5e] lg:pl-8">
           <h4 className="text-[#878787] font-semibold mb-4 text-xs uppercase">Mail Us:</h4>
           <p className="text-white/80 leading-relaxed text-xs">
-            FlipStore Internet Private Limited,<br/>
+            Flipkart Internet Private Limited,<br/>
             Buildings Alyssa, Begonia &<br/>
             Clove Embassy Tech Village,<br/>
             Outer Ring Road, Devarabeesanahalli Village,<br/>
@@ -63,7 +63,7 @@ export function Footer() {
         <div className="flex items-center gap-2 text-white/90"><TrendingUp className="w-4 h-4 text-yellow-400" /> Advertise</div>
         <div className="flex items-center gap-2 text-white/90"><Gift className="w-4 h-4 text-yellow-400" /> Gift Cards</div>
         <div className="flex items-center gap-2 text-white/90"><HelpCircle className="w-4 h-4 text-yellow-400" /> Help Center</div>
-        <div className="text-white/80">© 2007-2025 FlipStore.com</div>
+        <div className="text-white/80">© 2007-2025 Flipkart.com</div>
       </div>
     </footer>
   );

@@ -116,8 +116,19 @@ export function ProductCard({ product, onWishlistToggle }: ProductCardProps) {
           )}
         </div>
         
+        {/* Stock Status */}
+        <div className="pt-1">
+          {product.stock === 0 ? (
+            <span className="text-xs font-semibold text-red-500">Out of Stock</span>
+          ) : product.stock <= 5 ? (
+            <span className="text-xs font-semibold text-orange-500">Only {product.stock} left!</span>
+          ) : (
+            <span className="text-xs font-medium text-green-600">In Stock</span>
+          )}
+        </div>
+
         {/* Free Delivery */}
-        <div className="text-xs font-medium text-foreground pt-1">
+        <div className="text-xs font-medium text-foreground pt-0.5">
           Free delivery
         </div>
       </div>

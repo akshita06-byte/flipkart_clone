@@ -125,7 +125,7 @@ export default function Auth() {
                   </div>
 
                   <div className="text-xs text-muted-foreground leading-relaxed pt-4">
-                    By continuing, you agree to FlipStore's <span className="text-primary font-medium cursor-pointer">Terms of Use</span> and <span className="text-primary font-medium cursor-pointer">Privacy Policy</span>.
+                    By continuing, you agree to Flipkart's <span className="text-primary font-medium cursor-pointer">Terms of Use</span> and <span className="text-primary font-medium cursor-pointer">Privacy Policy</span>.
                   </div>
                 </div>
 
@@ -140,7 +140,7 @@ export default function Auth() {
 
                   <div className="text-center text-sm font-medium mt-auto pt-8">
                     <button type="button" onClick={() => setIsLogin(false)} className="text-primary hover:underline">
-                      New to FlipStore? Create an account
+                      New to Flipkart? Create an account
                     </button>
                   </div>
                 </div>

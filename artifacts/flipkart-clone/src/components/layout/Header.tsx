@@ -30,7 +30,7 @@ export function Header() {
         {/* Logo */}
         <Link href="/" className="flex flex-col justify-center items-start shrink-0 mr-6 group">
           <span className="font-display font-bold text-2xl tracking-tight italic">
-            FlipStore
+            Flipkart
           </span>
           <span className="text-[10px] text-white/90 hover:underline flex items-center group-hover:text-yellow-300 transition-colors">
             Explore <span className="text-yellow-400 font-bold ml-1">Plus</span>
