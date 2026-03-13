@@ -2,7 +2,7 @@ import { Layout } from "@/components/layout/Layout";
 import { ProductCard } from "@/components/ProductCard";
 import { useGetProducts, useGetCategories } from "@workspace/api-client-react";
 import { STATIC_PRODUCTS, STATIC_CATEGORIES } from "@/lib/static-data";
-import { useLocation, useSearch } from "wouter";
+import { useLocation, useSearch, Link } from "wouter";
 import { useState, useEffect } from "react";
 import { Filter, ChevronDown } from "lucide-react";
 
